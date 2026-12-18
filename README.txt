@@ -1,0 +1,1 @@
+Free deployment: upload contents of portfolio folder to a public GitHub repository, then Settings > Pages > Deploy from a branch > main / (root). Use the generated github.io URL. No custom domain required. Videos compressed for web delivery.
